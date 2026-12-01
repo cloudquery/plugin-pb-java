@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.47](https://github.com/cloudquery/plugin-pb-java/compare/v0.0.46...v0.0.47) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency org.mockito:mockito-core to v5.24.0 ([#282](https://github.com/cloudquery/plugin-pb-java/issues/282)) ([4df1cb4](https://github.com/cloudquery/plugin-pb-java/commit/4df1cb4dcb1e4d544706324a6361f6fa980c9e9b))
+* **deps:** Update Gradle to v9.8.2 ([#283](https://github.com/cloudquery/plugin-pb-java/issues/283)) ([e8480be](https://github.com/cloudquery/plugin-pb-java/commit/e8480be0e974bdf881abb5a2994b2002bac35313))
+* **deps:** Update Gradle to v9.9.2 ([#290](https://github.com/cloudquery/plugin-pb-java/issues/290)) ([3c0ec76](https://github.com/cloudquery/plugin-pb-java/commit/3c0ec76c74ba3292ba6092c1ded3f0d2f842f7d8))
+* **deps:** Update grpc-java monorepo to v1.85.1 ([#284](https://github.com/cloudquery/plugin-pb-java/issues/284)) ([11763fd](https://github.com/cloudquery/plugin-pb-java/commit/11763fd2d175feee77bc2555987d2ad52315d2e2))
+* **deps:** Update plugin com.google.protobuf to v0.10.1 ([#289](https://github.com/cloudquery/plugin-pb-java/issues/289)) ([e45dc1e](https://github.com/cloudquery/plugin-pb-java/commit/e45dc1ee52b6d93ad95aecde068c6f0935d2d7f7))
+
 ## [0.0.46](https://github.com/cloudquery/plugin-pb-java/compare/v0.0.45...v0.0.46) (2026-10-16)
 
 
