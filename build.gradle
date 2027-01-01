@@ -28,7 +28,7 @@ java {
 }
 
 def grpcVersion = '1.86.0'
-def protobufVersion = '4.36.2'
+def protobufVersion = '4.37.1'
 def protocVersion = protobufVersion
 
 dependencies {
