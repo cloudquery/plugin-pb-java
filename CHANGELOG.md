@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.0.47](https://github.com/cloudquery/plugin-pb-java/compare/v0.0.46...v0.0.47) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency org.mockito:mockito-core to v5.24.0 ([#282](https://github.com/cloudquery/plugin-pb-java/issues/282)) ([4df1cb4](https://github.com/cloudquery/plugin-pb-java/commit/4df1cb4dcb1e4d544706324a6361f6fa980c9e9b))
+* **deps:** Update dependency org.mockito:mockito-core to v5.25.0 ([#295](https://github.com/cloudquery/plugin-pb-java/issues/295)) ([6d00388](https://github.com/cloudquery/plugin-pb-java/commit/6d003881ee7369033726e1c841ba75329d844009))
+* **deps:** Update Gradle to v9.8.2 ([#283](https://github.com/cloudquery/plugin-pb-java/issues/283)) ([e8480be](https://github.com/cloudquery/plugin-pb-java/commit/e8480be0e974bdf881abb5a2994b2002bac35313))
+* **deps:** Update Gradle to v9.9.2 ([#290](https://github.com/cloudquery/plugin-pb-java/issues/290)) ([3c0ec76](https://github.com/cloudquery/plugin-pb-java/commit/3c0ec76c74ba3292ba6092c1ded3f0d2f842f7d8))
+* **deps:** Update Gradle to v9.9.4 ([#292](https://github.com/cloudquery/plugin-pb-java/issues/292)) ([4db8767](https://github.com/cloudquery/plugin-pb-java/commit/4db87670756fc0bc767b618a94012ae3c75ed518))
+* **deps:** Update grpc-java monorepo to v1.85.1 ([#284](https://github.com/cloudquery/plugin-pb-java/issues/284)) ([11763fd](https://github.com/cloudquery/plugin-pb-java/commit/11763fd2d175feee77bc2555987d2ad52315d2e2))
+* **deps:** Update grpc-java monorepo to v1.86.0 ([#293](https://github.com/cloudquery/plugin-pb-java/issues/293)) ([f9d11c9](https://github.com/cloudquery/plugin-pb-java/commit/f9d11c960a8a84b84de131e93ea4a649585a658f))
+* **deps:** Update plugin com.google.protobuf to v0.10.1 ([#289](https://github.com/cloudquery/plugin-pb-java/issues/289)) ([e45dc1e](https://github.com/cloudquery/plugin-pb-java/commit/e45dc1ee52b6d93ad95aecde068c6f0935d2d7f7))
+* **deps:** Update protobuf monorepo to v4.37.1 ([#294](https://github.com/cloudquery/plugin-pb-java/issues/294)) ([0ba57ed](https://github.com/cloudquery/plugin-pb-java/commit/0ba57ed5968733c3c19c4d837528a218e2df9531))
+* Generate Java Code from `plugin-pb` ([#296](https://github.com/cloudquery/plugin-pb-java/issues/296)) ([0a18831](https://github.com/cloudquery/plugin-pb-java/commit/0a18831e3c0da546daea32460b0be3feedfa18bb))
+
 ## [0.0.46](https://github.com/cloudquery/plugin-pb-java/compare/v0.0.45...v0.0.46) (2026-10-16)
 
 
